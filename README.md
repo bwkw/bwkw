@@ -1,10 +1,6 @@
 ### 💻 Skills
 
-[![TypeScript、NestJS、Prisma、PostgreSQL、MySQL、Python、PHP、Laravel、Vitest、React、Next.js、AWS、DynamoDB、Terraform、Docker、Linux、Bash、GitHub Actions](https://skillicons.dev/icons?i=ts,nest,prisma,postgres,mysql,py,php,laravel,vitest,react,next,aws,dynamodb,terraform,docker,linux,bash,githubactions&perline=9)](https://skillicons.dev)
-
-仕事では NestJS と PostgreSQL で API を開発し、AWS CDK でデータ連携基盤を構築しています。
-
-Claude Code・Cursor・Codex で使う設計・レビュー・検証の手順は [dotagents](https://github.com/bwkw/dotagents) に、mise を使った Mac のセットアップは [dotfiles](https://github.com/bwkw/dotfiles) にまとめています。
+[![TypeScript、NestJS、Prisma、PostgreSQL、Vitest、AWS、DynamoDB、Terraform、GitHub Actions、Bash、Linux、Docker、React、Next.js、Python、PHP、Laravel、MySQL](https://skillicons.dev/icons?i=ts,nest,prisma,postgres,vitest,aws,dynamodb,terraform,githubactions,bash,linux,docker,react,next,py,php,laravel,mysql&perline=9)](https://skillicons.dev)
 
 ### 📱 SNS
 
