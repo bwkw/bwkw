@@ -1,6 +1,6 @@
 ### 💻 Skills
 
-[![TypeScript、NestJS、Prisma、PostgreSQL、Vitest、AWS、DynamoDB、Terraform、GitHub Actions、Bash、Linux、Docker、React、Next.js、Python、PHP、Laravel、MySQL](https://skillicons.dev/icons?i=ts,nest,prisma,postgres,vitest,aws,dynamodb,terraform,githubactions,bash,linux,docker,react,next,py,php,laravel,mysql&perline=9)](https://skillicons.dev)
+[![AWS、DynamoDB、TypeScript、NestJS、Prisma、PostgreSQL、Redis、Terraform、GitHub Actions、Vitest、React、Next.js、Vue.js、Python、PHP、Laravel、MySQL、Docker、Linux、Bash](https://skillicons.dev/icons?i=aws,dynamodb,ts,nest,prisma,postgres,redis,terraform,githubactions,vitest,react,next,vue,py,php,laravel,mysql,docker,linux,bash&perline=10)](https://skillicons.dev)
 
 ### 📱 SNS
 
